@@ -1,6 +1,5 @@
 # A LOT of 1.8 Clients & Shit from 2017-2024
 
-![Minecraft 1.8 Banner](https://via.placeholder.com/800x200.png?text=Minecraft+1.8+Clients+Archive)  
 *A massive personal archive of Minecraft 1.8 clients n stuff collected by **GrafVillainous** from 2017 to 2024.*
 
 ---
